@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Mortoize's Stability Monitor
+## Notes: Opt-in frame-gap counters and loaded library diagnostics. /mst
+## Author: Mortoize
+## Version: 0.2.0-RC2
+Monitor.lua
+
+## SavedVariables: MortoizeStabilityMonitorDB

@@ -1,0 +1,38 @@
+{
+  "addon": "MortoizeStabilityMonitor",
+  "repository": "mortoize/StabilityMonitor-WOTLK",
+  "version": "0.2.0-RC2",
+  "previous_version": "0.2.0-RC1",
+  "roots": [
+    "MortoizeStabilityMonitor"
+  ],
+  "main_toc": "MortoizeStabilityMonitor/MortoizeStabilityMonitor.toc",
+  "version_field": "Version",
+  "license_payload": "MortoizeStabilityMonitor/LICENSE",
+  "asset_name": "StabilityMonitor-WOTLK-{version}.zip",
+  "files": {
+    "MortoizeStabilityMonitor/LICENSE": "LICENSE",
+    "MortoizeStabilityMonitor/Monitor.lua": "Source/MortoizeStabilityMonitor/Monitor.lua",
+    "MortoizeStabilityMonitor/MortoizeStabilityMonitor.toc": "Source/MortoizeStabilityMonitor/MortoizeStabilityMonitor.toc",
+    "MortoizeStabilityMonitor/PERFORMANCE_RELEASE_HU.txt": "Source/MortoizeStabilityMonitor/PERFORMANCE_RELEASE_HU.txt",
+    "MortoizeStabilityMonitor/STABILITY_RELEASE_HU.txt": "Source/MortoizeStabilityMonitor/STABILITY_RELEASE_HU.txt",
+    "MortoizeStabilityMonitor/THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md"
+  },
+  "tests": [
+    [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "Development",
+      "-p",
+      "test_publication.py"
+    ],
+    [
+      "Development/test_phase_trace.py"
+    ]
+  ],
+  "ci_dependencies": [],
+  "dependency_addons": [],
+  "release_notes": "Publication packaging release: documented source, explicit installer manifest, component notices, portable regression checks and automatic prereleases. Existing gameplay behavior and saved-data ownership are preserved."
+}

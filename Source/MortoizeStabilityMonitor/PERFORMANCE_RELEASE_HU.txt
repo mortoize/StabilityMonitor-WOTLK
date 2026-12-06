@@ -1,0 +1,5 @@
+MortoizeStabilityMonitor 0.2.0-RC1 – 2026-12-06
+
+Alapból kikapcsolt fázismérés: /mst start, /mst trace, /mst stop, /mst libs. Legfeljebb 128 esemény és 96 fázisösszesítő, 64 byte címkék. /mst start a következő reloadra is engedélyez, /mst stop kikapcsolja. Egy kis saját SavedVariables tárolja az opt-int és a legutóbbi korlátos trace-t; nincs comm, kényszerített GC vagy grafikai állítás. Saját addonfüggvények opt-in, visszaállítható mérőburkolatai; nil visszatérések és hibák megmaradnak. Frame-gap és mért Lua-fázis külön adat. Hard crash előtt a legutóbbi trace natív mentése nem garantálható.
+
+Csak forrás és javítócsomag. Nincs élő telepítés vagy külső WTF-írás. Offline Lua5.1/widget ellenőrzés; natív Dalaran/ICC/egér/kurzor elfogadás külön szükséges. Teljes kliensrestart az új TOC-modulokhoz.
