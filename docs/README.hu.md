@@ -1,6 +1,6 @@
 # StabilityMonitor-WOTLK
 
-> A `0.3.0-RC4` verzió dokumentációja (RC előkiadás).
+> A `0.3.0-RC5` verzió dokumentációja (RC előkiadás).
 
 Opt-in, bounded diagnostics for original WotLK addon phases and frame gaps.
 

@@ -1,6 +1,6 @@
 local function __m(value)local L=_G.MortoizeStabilityMonitor_DocumentationLocale;return L and L:Source(value)or value end
 -- Opt-in bounded local diagnostics. No comm, native input or GC control.
-local VERSION="0.3.0-RC4"
+local VERSION="0.3.0-RC5"
 local M={version=VERSION}
 MortoizeStabilityMonitor=M
 local f=CreateFrame("Frame");f:Hide()
