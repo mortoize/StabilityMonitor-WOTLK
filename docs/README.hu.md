@@ -1,6 +1,6 @@
 # StabilityMonitor-WOTLK
 
-> A helyi `0.3.0-RC3` fejlesztői verzió dokumentációja. A publikált telepítő továbbra is `0.2.0-RC2`; az itt leírt új nyelvi és súgófunkciók még nem részei annak a letöltésnek.
+> A `0.3.0-RC4` verzió dokumentációja (RC előkiadás).
 
 Opt-in, bounded diagnostics for original WotLK addon phases and frame gaps.
 

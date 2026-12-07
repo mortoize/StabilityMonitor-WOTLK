@@ -1,9 +1,10 @@
+local function __m(value)local L=_G.MortoizeStabilityMonitor_DocumentationLocale;return L and L:Source(value)or value end
 -- Opt-in bounded local diagnostics. No comm, native input or GC control.
-local VERSION="0.2.0-RC2"
+local VERSION="0.3.0-RC4"
 local M={version=VERSION}
 MortoizeStabilityMonitor=M
 local f=CreateFrame("Frame");f:Hide()
-local function say(text)print("|cffd7b56dMST|r: "..text)end
+local function say(text)local L=_G.MortoizeStabilityMonitor_DocumentationLocale;text=L and L:Source(text)or text;print("|cffd7b56dMST|r: "..text)end
 local function profileClock()return debugprofilestop and debugprofilestop() or 0 end
 local function pack(...)return {n=select('#',...),...}end
 local function database()
@@ -62,14 +63,14 @@ function M:Trace()
     local names={};for name in pairs(trace.phases)do names[#names+1]=name end
     table.sort(names,function(a,b)return trace.phases[a].max>trace.phases[b].max end)
     for n=1,math.min(12,#names)do local name=names[n];local s=trace.phases[name]
-        say(string.format("%s count=%d total=%.2fms max=%.2fms",name,s.count,s.total,s.max))
+        say(string.format(__m("%s count=%d total=%.2fms max=%.2fms"),name,s.count,s.total,s.max))
     end
     for n=1,math.min(16,trace.count)do
         local index=(trace.next-1-n)%128+1;local event=trace.events[index]
-        if event then say(string.format("%.3f %s %.2fms",event.at,event.name,event.ms)) end
+        if event then say(string.format(__m("%.3f %s %.2fms"),event.at,event.name,event.ms)) end
     end
     local wa=WeakAuras and WeakAuras.MortoizePerformance
-    if wa and wa.QueueStatus then local u,n,b=wa.QueueStatus();say(string.format("WA pending urgent/normal/background=%d/%d/%d",u,n,b))end
+    if wa and wa.QueueStatus then local u,n,b=wa.QueueStatus();say(string.format(__m("WA pending urgent/normal/background=%d/%d/%d"),u,n,b))end
 end
 function M:Start()
     if self.running then self:Stop() end
@@ -103,10 +104,10 @@ function M:Stop()
 end
 function M:Status()
     local s=self.samples
-    if s then say(string.format("frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
+    if s then say(string.format(__m("frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d"),
         s.frames,s.frames>0 and s.total*1000/s.frames or 0,s.max*1000,s.over33,s.over50,s.over100,s.over250,s.over1000))end
     local loaded=0;for i=1,GetNumAddOns()do if IsAddOnLoaded(i)then loaded=loaded+1 end end
-    say(string.format("v%s build=%s loaded=%d heap=%.1fMiB; frame gaps do not identify their cause.",VERSION,select(2,GetBuildInfo()),loaded,collectgarbage("count")/1024))
+    say(string.format(__m("v%s build=%s loaded=%d heap=%.1fMiB; frame gaps do not identify their cause."),VERSION,select(2,GetBuildInfo()),loaded,collectgarbage("count")/1024))
 end
 function M:Libraries()
     for _,major in ipairs({"LibGetFrame-1.0","SpecializedAbsorbs-1.0","AceComm-3.0","CallbackHandler-1.0"})do
@@ -123,7 +124,7 @@ function M:Libraries()
         end
     end
     local sched=DBMScheduler and DBMScheduler.MortoizeStability
-    if sched then say(string.format("DBM scheduler=%s callbacks=%d budget deferrals=%d max batch=%d max lateness=%.3fs",sched.revision,sched.callbacks,sched.budgetYields,sched.maxBatch,sched.maxLateness))end
+    if sched then say(string.format(__m("DBM scheduler=%s callbacks=%d budget deferrals=%d max batch=%d max lateness=%.3fs"),sched.revision,sched.callbacks,sched.budgetYields,sched.maxBatch,sched.maxLateness))end
     local gp=GarbageProtectorDB
     say("GarbageProtector saved enabled="..tostring(gp and gp.Enabled).." memory refresh interception="..tostring(gp and gp.HandleUpdateAddOnMemoryUsage))
     say("Memory counters may be stale. This monitor does not alter hooks or force collection.")
@@ -132,6 +133,7 @@ SLASH_MORTOIZESTABILITY1="/mst"
 SlashCmdList.MORTOIZESTABILITY=function(msg)
     local command=(msg or ""):lower():match("^%s*(.-)%s*$")
     if command=="start"then M:Start()elseif command=="stop"then M:Stop()
+    elseif command=="help"then local L=_G.MortoizeStabilityMonitor_DocumentationLocale;if L then L:OpenHelp()end
     elseif command=="libs"then M:Libraries()elseif command=="trace"then M:Trace()
     else M:Status();say("/mst start | stop | status | libs | trace")end
 end

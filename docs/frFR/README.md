@@ -1,6 +1,6 @@
 # MortoizeStabilityMonitor — Français
 
-> Documentation de la version de développement locale `0.3.0-RC3`. Le programme publié reste `0.2.0-RC2` ; les nouvelles fonctions de langue et d’aide décrites ici ne sont pas encore incluses dans ce téléchargement.
+> Documentation de la version `0.3.0-RC4` (préversion RC).
 
 - [Installation et mises à jour](installation.md)
 - [Démarrage et arrêt](start.md)

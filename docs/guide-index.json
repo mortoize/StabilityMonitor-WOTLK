@@ -1,0 +1,38 @@
+{
+  "addon": "MortoizeStabilityMonitor",
+  "locales": [
+    "enUS",
+    "huHU",
+    "deDE",
+    "frFR",
+    "esES",
+    "esMX",
+    "ruRU",
+    "koKR",
+    "zhCN",
+    "zhTW"
+  ],
+  "chapters": [
+    {
+      "id": "installation"
+    },
+    {
+      "id": "start"
+    },
+    {
+      "id": "frames"
+    },
+    {
+      "id": "trace"
+    },
+    {
+      "id": "libraries"
+    },
+    {
+      "id": "data"
+    },
+    {
+      "id": "localization"
+    }
+  ]
+}
