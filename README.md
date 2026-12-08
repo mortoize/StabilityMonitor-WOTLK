@@ -1,33 +1,3 @@
-## 0.3.0-RC18 - 2026-12-08 (local, unpublished)
-
-Opt-in inclusive GRM cost phases for Adler32, Permissions.Refresh, Store.EndBatch and Emit. No note/event arguments are retained. The existing wrapper preserves arguments, nil tuples, errors and owned restoration; absent and late providers remain optional. Nested durations overlap and must not be added. Detailed profiling, especially per-hash calls, adds overhead; use this measurement for attribution rather than FPS comparison. Default-off gameplay, GRM business code,96phase/128event bounds, network and GC behavior are unchanged. Native combat/reconnect/raid acceptance remains separate.
-
-## 0.3.0-RC17 - 2026-12-08 (local, unpublished)
-
-Preserve the original source name of capped `other` maximum spans and slow/clock-error ring events. Existing timing records,96phase/128event bounds, opt-in lifecycle, callbacks, network and GC behavior stay unchanged. These identities apply to new measurements; missing old names cannot be recovered retroactively. Native startup attribution remains a separate control.
-
-## Local 0.3.0-RC16 interrupted trace retention (unpublished)
-
-A fresh opt-in measurement retains at most one bounded unfinished prior trace as `interruptedRun`. Existing `lastRun` readers and completed measurements stay compatible. An unfinished trace can also result from exiting or reloading while measuring; it does not prove a disconnect. Native saving on a crash or disconnect is not guaranteed.
-
-## Local 0.3.0-RC15 Carbonite cached-event diagnostics (unpublished)
-
-Opt-in phases measure only the two existing Nx.Eve guild/friend handlers. XML callback source filtering remains strict; Carbonite and WeakAuras behavior is unchanged. Elapsed timings include nested/native work and are not exclusive CPU. Native attribution remains pending.
-
-## Local 0.3.0-RC14 WA readiness diagnostics (unpublished)
-
-Bounded read-only WA startup observations distinguish DBM timer/stage registration, trigger readiness and sound readiness. At most 2048 polls at 50ms minimum intervals and 16 transitions; polling stops after readiness. Timestamps are first observations, not exact transition times. Missing or failed producers do not imply readiness. `python -X utf8 -B Development/test_wa_readiness.py` also accepts `MONITOR_TEST_ARCHIVE` for immutable installer bytes. Native combat reconnect, actual sounds and FPS still require client acceptance.
-
-## Local 0.3.0-RC13 GRM worker diagnostics (unpublished)
-
-Opt-in direct phases for GRM roster scans, personal refresh and the two coroutine worker OnUpdate callbacks. Worker time excludes inter-frame waits; yielding job methods stay untouched. Costs can overlap when synchronous refresh runs inside a worker. Existing guild-consumer observations and phase96/script8 bounds remain. Native attribution needs a fresh capture.
-
-## Local 0.3.0-RC12 guild consumer diagnostics (unpublished)
-
-Opt-in observations for the first eight heartbeat frames identify allowlisted unprotected guild-event callback sources and inclusive costs. Source metadata comes from Lua5.1 dump headers; dumped code is never executed or retained. Native profiler stays off. Existing callbacks retain arguments, nil returns, errors and foreign-hook ownership. No gameplay policy or network changes. Native attribution awaits the new capture.
-
-> Local diagnostic candidate: **0.3.0-RC11**, installed only by explicit local deployment. The GitHub download below still describes the last published release. Startup traces preserve two clocks, first/worst gaps and readiness. RC11 also times the actual RaidHelper event/roster/hash/transport paths with scriptProfile off. Optional tracing reads native addon CPU counters on the first eight heartbeats when scriptProfile was enabled manually; it never changes the profiler setting.
-
 <div align="center">
 
 # Mortoize's Stability Monitor

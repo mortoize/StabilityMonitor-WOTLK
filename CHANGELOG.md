@@ -107,3 +107,22 @@ Bundle all public root Markdown referenced by the manual. Repository source/lice
 
 Publication packaging release: documented source, explicit installer manifest, component notices, portable regression checks and automatic prereleases. Existing gameplay behavior and saved-data ownership are preserved.
 
+## Additional release context moved from the README
+
+## Local 0.3.0-RC16 interrupted trace retention (unpublished)
+
+A fresh opt-in measurement retains at most one bounded unfinished prior trace as `interruptedRun`. Existing `lastRun` readers and completed measurements stay compatible. An unfinished trace can also result from exiting or reloading while measuring; it does not prove a disconnect. Native saving on a crash or disconnect is not guaranteed.
+
+## Local 0.3.0-RC15 Carbonite cached-event diagnostics (unpublished)
+
+Opt-in phases measure only the two existing Nx.Eve guild/friend handlers. XML callback source filtering remains strict; Carbonite and WeakAuras behavior is unchanged. Elapsed timings include nested/native work and are not exclusive CPU. Native attribution remains pending.
+
+## Local 0.3.0-RC13 GRM worker diagnostics (unpublished)
+
+Opt-in direct phases for GRM roster scans, personal refresh and the two coroutine worker OnUpdate callbacks. Worker time excludes inter-frame waits; yielding job methods stay untouched. Costs can overlap when synchronous refresh runs inside a worker. Existing guild-consumer observations and phase96/script8 bounds remain. Native attribution needs a fresh capture.
+
+## Local 0.3.0-RC12 guild consumer diagnostics (unpublished)
+
+Opt-in observations for the first eight heartbeat frames identify allowlisted unprotected guild-event callback sources and inclusive costs. Source metadata comes from Lua5.1 dump headers; dumped code is never executed or retained. Native profiler stays off. Existing callbacks retain arguments, nil returns, errors and foreign-hook ownership. No gameplay policy or network changes. Native attribution awaits the new capture.
+
+> Local diagnostic candidate: **0.3.0-RC11**, installed only by explicit local deployment. The GitHub download below still describes the last published release. Startup traces preserve two clocks, first/worst gaps and readiness. RC11 also times the actual RaidHelper event/roster/hash/transport paths with scriptProfile off. Optional tracing reads native addon CPU counters on the first eight heartbeats when scriptProfile was enabled manually; it never changes the profiler setting.
