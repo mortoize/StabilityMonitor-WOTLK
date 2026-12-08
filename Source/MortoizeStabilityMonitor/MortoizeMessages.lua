@@ -1,6 +1,11 @@
 -- Generated from docs/messages.json; run Development/localization.py.
 local L=_G["MortoizeStabilityMonitor_DocumentationLocale"]
-L.catalogs["enUS"]={
+local factories={}
+setmetatable(L.catalogs,{__index=function(t,code)
+ local build=factories[code];if not build then return end
+ local value=build();factories[code]=nil;rawset(t,code,value);return value
+end})
+factories["enUS"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM scheduler=%s callbacks=%d budget deferrals=%d max batch=%d max lateness=%.3fs",
  ["DEFERRED"]="Help will open after combat.",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
@@ -22,8 +27,8 @@ L.catalogs["enUS"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s count=%d total=%.2fms max=%.2fms",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build=%s loaded=%d heap=%.1fMiB; frame gaps do not identify their cause.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="WA pending urgent/normal/background=%d/%d/%d",
-}
-L.catalogs["huHU"]={
+} end
+factories["huHU"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM menetrend = %s visszahívás = %d költségvetési halasztások = %d max tétel = %d max lateness = %.3f",
  ["DEFERRED"]="A súgó harc után nyílik meg.",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="keret =%d avg =%.2fms max =%.2fms > = 33 / 50 / 100 / 250 / 1000ms =%d/%d/%d/%d/%d",
@@ -45,8 +50,8 @@ L.catalogs["huHU"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s szám =%d összesen =%.2fms max =%.2fms",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build =%s betöltve =%d halom =%.1fMiB; a kerethézagok nem azonosítják az okát.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="WA sürgős függőben/normal/background=%d/%d/%d",
-}
-L.catalogs["deDE"]={
+} end
+factories["deDE"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM Scheduler=%s Callbacks=%d Budgetaufschub=%d max batch=%d max lateness=%.3fs",
  ["DEFERRED"]="Hilfe wird nach dem Kampf geöffnet.",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
@@ -68,8 +73,8 @@ L.catalogs["deDE"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s count=%d total=%.2fms max=%.2fms",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build=%s loaded=%d heap=%.1fMiB; Framelücken identifizieren ihre Ursache nicht.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="WA anhängig dringend/normal/background=%d/%d/%d",
-}
-L.catalogs["frFR"]={
+} end
+factories["frFR"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM scheduler=%s callbacks=%d reports budgétaires=%d max batch=%d max lateness=%.3fs",
  ["DEFERRED"]="L'aide s'ouvrira après le combat.",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
@@ -91,8 +96,8 @@ L.catalogs["frFR"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="Nombre de %s = %d total = %.2fms max=%.2fms",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build=%s chargé=%d heap=%.1fMiB; les lacunes de l'image n'identifient pas leur cause.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="WA en attente d'urgence/normal/background=%d/%d/%d",
-}
-L.catalogs["esES"]={
+} end
+factories["esES"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM scheduler=%s callbacks=%d budget deferrals=%d max batch=%d max lateness=%.3fs",
  ["DEFERRED"]="La ayuda se abrirá después del combate.",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
@@ -114,8 +119,8 @@ L.catalogs["esES"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s count=%d total=%.2fms max=%.2fms",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build=%s loaded=%d heap=%.1fMiB; las brechas del marco no identifican su causa.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="WA pending urgent/normal/background=%d/%d/%d",
-}
-L.catalogs["esMX"]={
+} end
+factories["esMX"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM scheduler=%s callbacks=%d budget deferrals=%d max batch=%d max lateness=%.3fs",
  ["DEFERRED"]="La ayuda se abrirá después del combate.",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
@@ -137,8 +142,8 @@ L.catalogs["esMX"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s count=%d total=%.2fms max=%.2fms",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build=%s loaded=%d heap=%.1fMiB; las brechas del marco no identifican su causa.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="WA pending urgent/normal/background=%d/%d/%d",
-}
-L.catalogs["ruRU"]={
+} end
+factories["ruRU"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="Графикатор DBM = обратные вызовы %s = бюджетные отсрочки %d = %d max пакет = %d max поздняя опоздание = %.3f",
  ["DEFERRED"]="Помощь откроется после боя.",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="кадры = %d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
@@ -160,8 +165,8 @@ L.catalogs["ruRU"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s count=%d total=%.2fms max=%.2fms",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build=%s loaded=%d heap=%.1fMiB; пробелы в кадре не идентифицируют их причину.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="В ожидании срочного/normal/background=%d/%d/%d",
-}
-L.catalogs["koKR"]={
+} end
+factories["koKR"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM 스케줄러=%s 콜백=%d 예산 deferrals=%d 최대 일괄 처리 =%d 최대 lateness=%.3fs",
  ["DEFERRED"]="전투 후 도움이 될 것입니다.",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="프레임=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
@@ -183,8 +188,8 @@ L.catalogs["koKR"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s count=%d 합계=%.2fms max=%.2fms",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build=%s loaded=%d heap=%.1fMiB; 프레임 간격은 그들의 원인을 식별하지 않습니다.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="긴급한 /normal/background=%d/%d/%d를 구부리는 WA",
-}
-L.catalogs["zhCN"]={
+} end
+factories["zhCN"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM 调度器=%s 调用=%d 预算递延=%d 最大批量= (单位:千美元)%d 最大延迟=%.3fs (中文(简体) ).",
  ["DEFERRED"]="战斗结束后会有人帮忙",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="帧=%d avg= = (单位:千兆克)%.2f最大分数=%.2f分钟 >=33/50/100/250/1000ms=(单位:千美元)%d/%d/%d/%d/%d",
@@ -206,8 +211,8 @@ L.catalogs["zhCN"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s 计数=%d 总计=%.2f最大分数=%.2f分钟",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="五、导 言%s 积分=%s 装入=%d 堆积=%.1fMiB; 帧缺口不能识别其原因.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="西澳大利亚州紧急/normal/background=%d/%d/%d",
-}
-L.catalogs["zhTW"]={
+} end
+factories["zhTW"]=function()return {
  ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM 排程器=%s 呼叫=%d 預算遞延=%d 最大批次= (單位:千美元)%d 最大延遲=%.3fs (中文(簡體) ).",
  ["DEFERRED"]="戰鬥結束後會有人幫忙",
  ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="幀=%d avg= = (單位:千兆克)%.2f最大分數=%.2f分鐘 >=33/50/100/250/1000ms=(單位:千美元)%d/%d/%d/%d/%d",
@@ -229,7 +234,7 @@ L.catalogs["zhTW"]={
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s 計數=%d 總計=%.2f最大分數=%.2f分鐘",
  ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="五、導 言%s 積分=%s 裝入=%d 堆積=%.1fMiB; 幀缺口不能識別其原因.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="西澳大利亞州緊急/normal/background=%d/%d/%d",
-}
+} end
 L.englishIndex={
  ["%.3f %s %.2fms"]="M_3F_S_2FMS_C6F3B9FB",
  ["%s count=%d total=%.2fms max=%.2fms"]="S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23",

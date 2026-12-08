@@ -1,10 +1,11 @@
 {
   "addon": "MortoizeStabilityMonitor",
   "repository": "mortoize/StabilityMonitor-WOTLK",
-  "version": "0.3.0-RC5",
-  "previous_version": "0.3.0-RC4",
+  "version": "0.3.0-RC18",
+  "previous_version": "0.3.0-RC17",
   "roots": [
-    "MortoizeStabilityMonitor"
+    "MortoizeStabilityMonitor",
+    "MortoizeStabilityMonitor_Documentation"
   ],
   "main_toc": "MortoizeStabilityMonitor/MortoizeStabilityMonitor.toc",
   "version_field": "Version",
@@ -115,7 +116,10 @@
     "MortoizeStabilityMonitor/docs/zhTW/libraries.md": "docs/zhTW/libraries.md",
     "MortoizeStabilityMonitor/docs/zhTW/localization.md": "docs/zhTW/localization.md",
     "MortoizeStabilityMonitor/docs/zhTW/start.md": "docs/zhTW/start.md",
-    "MortoizeStabilityMonitor/docs/zhTW/trace.md": "docs/zhTW/trace.md"
+    "MortoizeStabilityMonitor/docs/zhTW/trace.md": "docs/zhTW/trace.md",
+    "MortoizeStabilityMonitor_Documentation/GuideData.lua": "Source/MortoizeStabilityMonitor_Documentation/GuideData.lua",
+    "MortoizeStabilityMonitor_Documentation/MortoizeStabilityMonitor_Documentation.toc": "Source/MortoizeStabilityMonitor_Documentation/MortoizeStabilityMonitor_Documentation.toc",
+    "MortoizeStabilityMonitor/Startup.lua": "Source/MortoizeStabilityMonitor/Startup.lua"
   },
   "tests": [
     [
@@ -151,10 +155,43 @@
       "Development",
       "-p",
       "test_display_labels.py"
+    ],
+    [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "Development",
+      "-p",
+      "test_lazy_documentation.py"
+    ],
+    [
+      "Development/test_startup_trace.py"
+    ],
+    [
+      "Development/test_cpu_frames.py"
+    ],
+    [
+      "Development/test_guild_consumers.py"
+    ],
+    [
+      "Development/test_grm_workers.py"
+    ],
+    [
+      "Development/test_wa_readiness.py"
+    ],
+    [
+      "Development/test_interrupted_run.py"
+    ],
+    [
+      "Development/test_capped_phase_sources.py"
+    ],
+    [
+      "Development/test_grm_cost_breakdown.py"
     ]
   ],
   "ci_dependencies": [],
   "dependency_addons": [],
-  "release_notes": "README and visual identity RC for original WoW 3.3.5a.\n\n- Product-specific gold/blue logo and wordmark, with light/dark artwork and local PNG/SVG assets.\n- Centered README header with live CI, prerelease version, client, language, issue and support badges.\n- Short features and quick start, direct installer links, ten-language manual navigation and collapsible folder/developer details.\n- Existing original screenshots, accepted emblems and upstream credits are retained. The complete logo assets accompany the installable documentation.\n\nThis is an RC prerelease. This revision changes documentation, artwork and release-version metadata; gameplay behavior, saved-data schemas and integration ownership are unchanged. Existing localization and searchable EC help are retained. No additional native-client acceptance or live installation is claimed.\n",
-  "previous_local_candidate": "0.3.0-RC2"
+  "release_notes": "Optional opt-in inclusive GRM hash, permissions, batch and Emit cost breakdown, without payload details. Nested spans overlap; observer overhead prevents interpreting this control as an FPS comparison. Business code, lifecycle, network, GC and phase/ring bounds unchanged.",
+  "previous_local_candidate": "0.3.0-RC15"
 }

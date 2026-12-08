@@ -1,3 +1,9 @@
+Monitor 0.3.0-RC16 - 2026-12-08
+
+Az automatikus, friss Lua-session indítása egy korábbi, stop-marker nélküli, ismert schema2 mérést tarthat meg az interruptedRun mezőben. A lastRun továbbra is a jelenlegi mérés. Legfeljebb egy korábbi, a meglévő 128 eseményes és 96 fázisos korlátokat teljesítő trace marad. Referenciaátadás történik; nincs mélymásolás vagy új, képkockánkénti munka.
+
+Aktív mérés közbeni normál kilépés vagy reload után is maradhat befejezetlen trace; ez nem DC-bizonyíték. A játék nem garantál fizikai SavedVariables-mentést minden DC vagy crash előtt, és ezt az addon nem tudja kikényszeríteni. A változás a diagnosztikai adatmegőrzést javítja; a disconnect oka továbbra is vizsgálandó.
+
 MortoizeStabilityMonitor 0.2.0-RC1 – 2026-12-06
 
 Alapból kikapcsolt fázismérés: /mst start, /mst trace, /mst stop, /mst libs. Legfeljebb 128 esemény és 96 fázisösszesítő, 64 byte címkék. /mst start a következő reloadra is engedélyez, /mst stop kikapcsolja. Egy kis saját SavedVariables tárolja az opt-int és a legutóbbi korlátos trace-t; nincs comm, kényszerített GC vagy grafikai állítás. Saját addonfüggvények opt-in, visszaállítható mérőburkolatai; nil visszatérések és hibák megmaradnak. Frame-gap és mért Lua-fázis külön adat. Hard crash előtt a legutóbbi trace natív mentése nem garantálható.

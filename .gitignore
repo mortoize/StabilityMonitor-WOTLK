@@ -33,12 +33,15 @@
 !/Development/test_display_labels.py
 !/Development/test_localization.py
 !/Development/test_phase_trace.py
+!/Development/test_startup_trace.py
+!/Development/test_cpu_frames.py
 !/Development/test_publication.py
 !/LICENSE
 !/README.md
 !/SECURITY.md
 !/SUPPORT.md
 !/Source/MortoizeStabilityMonitor/Monitor.lua
+!/Source/MortoizeStabilityMonitor/Startup.lua
 !/Source/MortoizeStabilityMonitor/MortoizeGuide.lua
 !/Source/MortoizeStabilityMonitor/MortoizeLocale.lua
 !/Source/MortoizeStabilityMonitor/MortoizeLocaleBridge.lua
@@ -142,3 +145,27 @@
 !/publication-manifest.json
 !/release-manifest.json
 !/requirements-ci.txt
+
+# Explicit public inputs for the local performance RC.
+!/Development/
+!/Development/lazy_localization.py
+!/Development/test_lazy_documentation.py
+!/Source/
+!/Source/MortoizeStabilityMonitor_Documentation/
+!/Source/MortoizeStabilityMonitor_Documentation/GuideData.lua
+!/Source/MortoizeStabilityMonitor_Documentation/MortoizeStabilityMonitor_Documentation.toc
+
+# Portable guild consumer diagnostics regression.
+!/Development/test_guild_consumers.py
+
+!/Development/test_grm_workers.py
+
+!/Development/test_wa_readiness.py
+
+!/Development/test_interrupted_run.py
+
+# Portable collapsed-phase source attribution regressions.
+!/Development/test_capped_phase_sources.py
+
+# Portable opt-in GRM cost breakdown regressions.
+!/Development/test_grm_cost_breakdown.py

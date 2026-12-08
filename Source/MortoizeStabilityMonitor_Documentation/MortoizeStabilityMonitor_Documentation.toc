@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: MortoizeStabilityMonitor - Documentation
+## Version: 0.3.0-RC18
+## Dependencies: MortoizeStabilityMonitor
+## LoadOnDemand: 1
+GuideData.lua

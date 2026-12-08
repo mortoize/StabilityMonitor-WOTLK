@@ -2,11 +2,12 @@
 ## Title: Mortoize's Stability Monitor
 ## Notes: Opt-in frame-gap counters and loaded library diagnostics. /mst
 ## Author: Mortoize
-## Version: 0.3.0-RC5
+## Version: 0.3.0-RC18
 MortoizeLocale.lua
 MortoizeMessages.lua
 MortoizeGuide.lua
 Monitor.lua
+Startup.lua
 
 ## SavedVariables: MortoizeStabilityMonitorDB, MortoizeLocale_MortoizeStabilityMonitor
 MortoizeLocaleBridge.lua
