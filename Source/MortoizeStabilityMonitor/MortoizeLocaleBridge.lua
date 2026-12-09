@@ -6,7 +6,7 @@ if not A then return end
 L.legacySelection=function()return nil end
 L.rootKey="mortoizeStabilityMonitor";L.helpKey="help"
 L.standalone=true
-L.title=A.title or A.DisplayName or A.Name or ADDON
+L.title="|cff76b8e7Mortoize's|r |cffd7b56dStability Monitor|r"
 A.DocumentationLocale=L
 local function text(en,hu,language)return L:Text(en,hu,language)end
 local function branch()return L:Language()=="huHU"and"hu"or"en"end

@@ -1,8 +1,8 @@
 ## Interface: 30300
-## Title: Mortoize's Stability Monitor
+## Title: |cff76b8e7Mortoize's|r |cffd7b56dStability Monitor|r
 ## Notes: Opt-in frame-gap counters and loaded library diagnostics. /mst
 ## Author: Mortoize
-## Version: 0.3.0-RC18
+## Version: 0.3.1
 MortoizeLocale.lua
 MortoizeMessages.lua
 MortoizeGuide.lua

@@ -243,7 +243,7 @@
     },
     "MST_START_STOP_STATUS_LIBS_TRACE_D000C586": {
       "enUS": "/mst start | stop | status | libs | trace",
-      "huHU": "/mst start - 124; stop - 124; status - 124; libs - 124; trace",
+      "huHU": "/mst start | stop | status | libs | trace",
       "deDE": "/mst start | stop | status | libs | trace",
       "frFR": "Statut d'arrêt de /mst start-",
       "esES": "/mst start Silencio parar la situación actual",
@@ -300,5 +300,8 @@
     "Use a supported language code outside combat and finish any active operation before changing language.": "LANGUAGE_BUSY",
     "Támogatott nyelvkódot adj meg, és nyelvváltás előtt fejezd be a harcot vagy az aktív műveletet.": "LANGUAGE_BUSY"
   },
-  "translation_notes": "Existing Hungarian retained. Additional locales use build-time machine translation with protected names, commands and format tokens. Addons and CI have no translation-service dependency."
+  "translation_notes": "Existing Hungarian retained. Additional locales use build-time machine translation with protected names, commands and format tokens. Addons and CI have no translation-service dependency.",
+  "reviewed_hungarian": [
+    "MST_START_STOP_STATUS_LIBS_TRACE_D000C586"
+  ]
 }

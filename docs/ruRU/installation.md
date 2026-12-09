@@ -7,6 +7,7 @@
 Папки аддонов:
 
 - `MortoizeStabilityMonitor`
+- `MortoizeStabilityMonitor_Documentation`
 
 Резервное копирование сохраненных переменных с клиентом, закрытым перед обновлением. Основные хранимые переменные: MortoizeStabilityMonitorDB. Сохраните папки модулей и старые настройки; не перезаписывайте WTF с чужими файлами.
 

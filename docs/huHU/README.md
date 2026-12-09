@@ -1,6 +1,6 @@
 # MortoizeStabilityMonitor — Magyar
 
-> A `0.3.0-RC5` verzió dokumentációja (RC előkiadás).
+> A `0.3.1` verzió dokumentációja (stabil kiadás).
 
 - [Telepítés és frissítés](installation.md)
 - [Indítás és leállítás](start.md)

@@ -1,7 +1,10 @@
 """Original-client startup observations preserve native operations and callback ownership."""
+import json
+from pathlib import Path
 import unittest
 from test_phase_trace import env
 
+RELEASE_VERSION = json.loads((Path(__file__).resolve().parents[1] / 'release-manifest.json').read_text('utf-8'))['version']
 
 class StartupTraceTests(unittest.TestCase):
     def test_gap_threshold_and_optional_provider_absence_are_explicit(self):
@@ -43,7 +46,7 @@ class StartupTraceTests(unittest.TestCase):
           assert(not MortoizeStabilityMonitorDB.enabled)''')
 
     def test_start_pew_stop_copy_readiness_and_build_without_mutating_providers(self):
-        l=env();l.execute('''cvarReads=0
+        l=env();l.globals().ExpectedMonitorVersion=RELEASE_VERSION;l.execute('''cvarReads=0
           function GetCVar(k)assert(k=='scriptProfile');cvarReads=cvarReads+1;return '0'end
           function SetCVar()error('must not change CVar')end
           local finished=false;local queue=3
@@ -52,7 +55,7 @@ class StartupTraceTests(unittest.TestCase):
           RoleUISync={Core={pending='Login',wait=.25,initialized=true,busy=false}}
           DataStore_Achievements={MortoizePerformance={batches=64,maxMS=1.7,running=true}}
           M:Start();local start=M.trace.states.start
-          assert(start.build=='12340' and start.monitorVersion=='0.3.0-RC18' and start.scriptProfile=='0')
+          assert(start.build=='12340' and start.monitorVersion==ExpectedMonitorVersion and start.scriptProfile=='0')
           assert(start.wa.loginFinished==false and start.wa.urgent==3 and start.wa.normal==2 and start.wa.background==1)
           Now=101;F.OnEvent(F,'PLAYER_ENTERING_WORLD');local pew=M.trace.states.pew
           assert(pew.at==101 and pew.frame==0 and M.trace.pewCount==1)

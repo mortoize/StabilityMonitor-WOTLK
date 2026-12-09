@@ -1,6 +1,6 @@
 # MortoizeStabilityMonitor — Español (Latinoamérica)
 
-> Documentación de la versión `0.3.0-RC5` (versión preliminar RC).
+> Documentación de la versión `0.3.1` (versión estable).
 
 - [Instalación y actualizaciones](installation.md)
 - [Comenzando y parando](start.md)

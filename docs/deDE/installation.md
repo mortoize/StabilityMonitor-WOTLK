@@ -7,6 +7,7 @@ Schließe WoW vollständig. Entpacke alle unten aufgeführten Ordner direkt nach
 Addonordner:
 
 - `MortoizeStabilityMonitor`
+- `MortoizeStabilityMonitor_Documentation`
 
 Sichern Sie SavedVariables mit dem Client, der vor einem Update geschlossen wurde. Primär gespeicherte Variablen: MortoizeStabilityMonitorDB. Modulordner und alte Einstellungen aufbewahren; WTF nicht mit Dateien anderer überschreiben.
 

@@ -1,5 +1,6 @@
 -- Generated from docs/messages.json; run Development/localization.py.
 local L=_G["MortoizeStabilityMonitor_DocumentationLocale"]
+L.reviewedHungarian={["MST_START_STOP_STATUS_LIBS_TRACE_D000C586"]=true}
 local factories={}
 setmetatable(L.catalogs,{__index=function(t,code)
  local build=factories[code];if not build then return end
@@ -39,7 +40,7 @@ factories["huHU"]=function()return {
  ["LANGUAGE_BUSY"]="Támogatott nyelvkódot adj meg, és nyelvváltás előtt fejezd be a harcot vagy az aktív műveletet.",
  ["MEASUREMENT_STARTED_MST_STOP_PRINTS_THE_COUNTERS_7C9FEE96"]="Megkezdődött a mérés. /mst stop Nyomtassa le a számlálókat.",
  ["MEMORY_COUNTERS_MAY_BE_STALE_THIS_MONITOR_DOES_NOT_A_A3EF6837"]="A memóriaszámlálók elállhatnak. Ez a monitor nem változtatja meg a horgokat vagy az erőgyűjtést.",
- ["MST_START_STOP_STATUS_LIBS_TRACE_D000C586"]="/mst start - 124; stop - 124; status - 124; libs - 124; trace",
+ ["MST_START_STOP_STATUS_LIBS_TRACE_D000C586"]="/mst start | stop | status | libs | trace",
  ["M_3F_S_2FMS_C6F3B9FB"]="%.3f %s %.2fms",
  ["NO_ELVUI"]="Az útmutatót engedélyezett ElvUI mellett az /ec-ben, vagy a letöltött csomag docs/huHU mappájában olvashatod.",
  ["NO_MATCHES"]="Nincs megfelelő fejezet. Az útmutatóhoz töröld a keresést.",

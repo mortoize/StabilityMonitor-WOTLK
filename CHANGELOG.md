@@ -1,3 +1,17 @@
+## 0.3.1 - 2026-12-09
+
+Stable release of the latest maintained 0.3.0-RC20 candidate, with audited documentation and installer metadata. Original-WotLK APIs, storage ownership, protocols and optional capability contracts are preserved; addon release labels may differ. Required interoperability and product regressions are rerun for this release. Native server/raid/render acceptance is documented separately.
+
+## 0.3.0-RC20 (local candidate)
+
+Unified product display colors in configuration, runtime headings and addon labels; preserve original names, locales and profile fonts.
+
+Validation: portable Lua 5.1 and product CI; native-client rendering remains separate.
+
+## 0.3.0-RC19 — 2026-12-09 (local RC)
+
+Hungarian terminology and help corrections; preserve English WoW terms and multilingual aliases. Bound addon-owned button captions without changing the profile font. Existing gameplay/data/protocol contracts remain unchanged. Offline checks and native-client acceptance are separate.
+
 ## 0.3.0-RC18 - 2026-12-08 (local, unpublished)
 
 Opt-in inclusive GRM cost phases for Adler32, Permissions.Refresh, Store.EndBatch and Emit. No note/event arguments are retained. The existing wrapper preserves arguments, nil tuples, errors and owned restoration; absent and late providers remain optional. Nested durations overlap and must not be added. Detailed profiling, especially per-hash calls, adds overhead; use this measurement for attribution rather than FPS comparison. Default-off gameplay, GRM business code,96phase/128event bounds, network and GC behavior are unchanged. Native combat/reconnect/raid acceptance remains separate.

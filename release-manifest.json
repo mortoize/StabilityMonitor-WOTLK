@@ -1,8 +1,8 @@
 {
   "addon": "MortoizeStabilityMonitor",
   "repository": "mortoize/StabilityMonitor-WOTLK",
-  "version": "0.3.0-RC18",
-  "previous_version": "0.3.0-RC17",
+  "version": "0.3.1",
+  "previous_version": "0.3.0-RC19",
   "roots": [
     "MortoizeStabilityMonitor",
     "MortoizeStabilityMonitor_Documentation"
@@ -123,6 +123,15 @@
   },
   "tests": [
     [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "Development",
+      "-p",
+      "test_release_integration_gate.py"
+    ],
+    [
       "Development/localization.py",
       "--check"
     ],
@@ -188,10 +197,36 @@
     ],
     [
       "Development/test_grm_cost_breakdown.py"
+    ],
+    [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "Development",
+      "-p",
+      "test_terminology_layout.py"
+    ],
+    [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "Development",
+      "-p",
+      "test_design_identity.py"
     ]
   ],
   "ci_dependencies": [],
   "dependency_addons": [],
-  "release_notes": "Optional opt-in inclusive GRM hash, permissions, batch and Emit cost breakdown, without payload details. Nested spans overlap; observer overhead prevents interpreting this control as an FPS comparison. Business code, lifecycle, network, GC and phase/ring bounds unchanged.",
-  "previous_local_candidate": "0.3.0-RC15"
+  "release_notes": "Stable release of the latest maintained original-WotLK candidate, including the reviewed functionality and interoperability repairs, complete installation folder lists and current ten-language documentation. API/capability/data schemas remain independently versioned; matching addon release numbers are not required. Offline checks and native client acceptance remain separate.",
+  "previous_local_candidate": "0.3.0-RC15",
+  "integration": {
+    "required": true,
+    "suite": "Development/release_integration.py",
+    "lock": "Development/integration-lock.json",
+    "architecture": "Development/integration-architecture.json",
+    "selection": "candidate_contracts",
+    "schema": 2
+  }
 }
