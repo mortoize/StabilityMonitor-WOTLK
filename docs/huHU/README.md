@@ -1,6 +1,6 @@
 # MortoizeStabilityMonitor — Magyar
 
-> Documentation for version `0.3.2-RC1` (RC prerelease).
+> A `0.3.2-RC1` verzió dokumentációja (RC előzetes kiadás).
 
 - [Telepítés és frissítés](installation.md)
 - [Indítás és leállítás](start.md)

@@ -1,6 +1,6 @@
 # MortoizeStabilityMonitor — Deutsch
 
-> Documentation for version `0.3.2-RC1` (RC prerelease).
+> Dokumentation für Version `0.3.2-RC1` (RC-Vorabversion).
 
 - [Installation und Aktualisierungen](installation.md)
 - [Anfahren und Stoppen](start.md)
