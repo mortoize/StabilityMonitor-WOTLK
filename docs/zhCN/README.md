@@ -1,6 +1,6 @@
 # MortoizeStabilityMonitor — 简体中文
 
-> 版本 `0.3.1` 文档（稳定版本）。
+> Documentation for version `0.3.2-RC1` (RC prerelease).
 
 - [安装和更新](installation.md)
 - [开始和停止](start.md)

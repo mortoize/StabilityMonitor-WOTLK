@@ -1,6 +1,6 @@
 # MortoizeStabilityMonitor — 한국어
 
-> 버전 `0.3.1` 문서 (정식 릴리스).
+> Documentation for version `0.3.2-RC1` (RC prerelease).
 
 - [설치 및 업데이트](installation.md)
 - [시작 및 중지](start.md)

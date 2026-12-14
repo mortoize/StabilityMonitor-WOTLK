@@ -1,8 +1,8 @@
 {
   "addon": "MortoizeStabilityMonitor",
   "repository": "mortoize/StabilityMonitor-WOTLK",
-  "version": "0.3.1",
-  "previous_version": "0.3.0-RC19",
+  "version": "0.3.2-RC1",
+  "previous_version": "0.3.1",
   "roots": [
     "MortoizeStabilityMonitor",
     "MortoizeStabilityMonitor_Documentation"
@@ -228,7 +228,7 @@
   ],
   "ci_dependencies": [],
   "dependency_addons": [],
-  "release_notes": "Stable release of the latest maintained original-WotLK candidate, including the reviewed functionality and interoperability repairs, complete installation folder lists and current ten-language documentation. API/capability/data schemas remain independently versioned; matching addon release numbers are not required. Offline checks and native client acceptance remain separate.",
+  "release_notes": "Adds mandatory Lua 5.1 and LuaJIT 2.1 compiler checks for installer Lua and inline XML scripts, with separate per-function constant budgets and required compiler backends. Existing gameplay behavior, data ownership and runtime compatibility contracts are preserved. This release carries the accepted compatibility task's build safeguards; no new native raid/server or quantitative performance acceptance is claimed.",
   "previous_local_candidate": "0.3.0-RC15",
   "integration": {
     "required": true,

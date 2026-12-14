@@ -1,6 +1,6 @@
 # MortoizeStabilityMonitor — Русский
 
-> Документация версии `0.3.1` (стабильный выпуск).
+> Documentation for version `0.3.2-RC1` (RC prerelease).
 
 - [Установка и обновления](installation.md)
 - [Начинать и останавливаться](start.md)
