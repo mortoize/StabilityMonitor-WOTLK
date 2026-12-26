@@ -1,6 +1,6 @@
 -- Generated from docs/messages.json; run Development/localization.py.
 local L=_G["MortoizeStabilityMonitor_DocumentationLocale"]
-L.reviewedHungarian={["MST_START_STOP_STATUS_LIBS_TRACE_D000C586"]=true}
+L.reviewedHungarian={["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]=true,["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]=true,["MEASUREMENT_STARTED_MST_STOP_PRINTS_THE_COUNTERS_7C9FEE96"]=true,["MEMORY_COUNTERS_MAY_BE_STALE_THIS_MONITOR_DOES_NOT_A_A3EF6837"]=true,["MST_START_STOP_STATUS_LIBS_TRACE_D000C586"]=true,["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]=true}
 local factories={}
 setmetatable(L.catalogs,{__index=function(t,code)
  local build=factories[code];if not build then return end
@@ -30,16 +30,16 @@ factories["enUS"]=function()return {
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="WA pending urgent/normal/background=%d/%d/%d",
 } end
 factories["huHU"]=function()return {
- ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM menetrend = %s visszahívás = %d költségvetési halasztások = %d max tétel = %d max lateness = %.3f",
+ ["DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF"]="DBM-ütemező=%s callbackek=%d keret miatti halasztások=%d max köteg=%d max késés=%.3fs",
  ["DEFERRED"]="A súgó harc után nyílik meg.",
- ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="keret =%d avg =%.2fms max =%.2fms > = 33 / 50 / 100 / 250 / 1000ms =%d/%d/%d/%d/%d",
+ ["FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57"]="Képkockák=%d átlag=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
  ["GUIDE"]="Útmutató",
  ["HELP"]="Súgó",
  ["LANGUAGE"]="Nyelv",
  ["LANGUAGE_AUTO"]="Kliens nyelvének követése",
  ["LANGUAGE_BUSY"]="Támogatott nyelvkódot adj meg, és nyelvváltás előtt fejezd be a harcot vagy az aktív műveletet.",
- ["MEASUREMENT_STARTED_MST_STOP_PRINTS_THE_COUNTERS_7C9FEE96"]="Megkezdődött a mérés. /mst stop Nyomtassa le a számlálókat.",
- ["MEMORY_COUNTERS_MAY_BE_STALE_THIS_MONITOR_DOES_NOT_A_A3EF6837"]="A memóriaszámlálók elállhatnak. Ez a monitor nem változtatja meg a horgokat vagy az erőgyűjtést.",
+ ["MEASUREMENT_STARTED_MST_STOP_PRINTS_THE_COUNTERS_7C9FEE96"]="A mérés elindult. A /mst stop kiírja a számlálókat.",
+ ["MEMORY_COUNTERS_MAY_BE_STALE_THIS_MONITOR_DOES_NOT_A_A3EF6837"]="A memóriaszámlálók elavultak lehetnek. A monitor nem módosít hookokat és nem kényszerít szemétgyűjtést.",
  ["MST_START_STOP_STATUS_LIBS_TRACE_D000C586"]="/mst start | stop | status | libs | trace",
  ["M_3F_S_2FMS_C6F3B9FB"]="%.3f %s %.2fms",
  ["NO_ELVUI"]="Az útmutatót engedélyezett ElvUI mellett az /ec-ben, vagy a letöltött csomag docs/huHU mappájában olvashatod.",
@@ -49,7 +49,7 @@ factories["huHU"]=function()return {
  ["RELOAD"]="A nyelv mentve. A már megnyitott ablakok frissítéséhez töltsd újra a felületet.",
  ["SEARCH"]="Keresés minden fejezetben",
  ["S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23"]="%s szám =%d összesen =%.2fms max =%.2fms",
- ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build =%s betöltve =%d halom =%.1fMiB; a kerethézagok nem azonosítják az okát.",
+ ["V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813"]="v%s build=%s betöltve=%d heap=%.1fMiB; a képkockakimaradás önmagában nem azonosítja az okot.",
  ["WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6"]="WA sürgős függőben/normal/background=%d/%d/%d",
 } end
 factories["deDE"]=function()return {
@@ -263,16 +263,20 @@ L.sourceIndex={
  ["%.3f %s %.2fms"]="M_3F_S_2FMS_C6F3B9FB",
  ["%s count=%d total=%.2fms max=%.2fms"]="S_COUNT_D_TOTAL_2FMS_MAX_2FMS_F67C9C23",
  ["/mst start | stop | status | libs | trace"]="MST_START_STOP_STATUS_LIBS_TRACE_D000C586",
+ ["A memóriaszámlálók elavultak lehetnek. A monitor nem módosít hookokat és nem kényszerít szemétgyűjtést."]="MEMORY_COUNTERS_MAY_BE_STALE_THIS_MONITOR_DOES_NOT_A_A3EF6837",
+ ["A mérés elindult. A /mst stop kiírja a számlálókat."]="MEASUREMENT_STARTED_MST_STOP_PRINTS_THE_COUNTERS_7C9FEE96",
  ["A nyelv mentve. A már megnyitott ablakok frissítéséhez töltsd újra a felületet."]="RELOAD",
  ["A súgó harc után nyílik meg."]="DEFERRED",
  ["Az útmutatót engedélyezett ElvUI mellett az /ec-ben, vagy a letöltött csomag docs/huHU mappájában olvashatod."]="NO_ELVUI",
  ["DBM scheduler=%s callbacks=%d budget deferrals=%d max batch=%d max lateness=%.3fs"]="DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF",
+ ["DBM-ütemező=%s callbackek=%d keret miatti halasztások=%d max köteg=%d max késés=%.3fs"]="DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF",
  ["Follow client"]="LANGUAGE_AUTO",
  ["Guide"]="GUIDE",
  ["Help"]="HELP",
  ["Help will open after combat."]="DEFERRED",
  ["Keresés minden fejezetben"]="SEARCH",
  ["Kliens nyelvének követése"]="LANGUAGE_AUTO",
+ ["Képkockák=%d átlag=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d"]="FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57",
  ["Language"]="LANGUAGE",
  ["Measurement started. /mst stop prints the counters."]="MEASUREMENT_STARTED_MST_STOP_PRINTS_THE_COUNTERS_7C9FEE96",
  ["Memory counters may be stale. This monitor does not alter hooks or force collection."]="MEMORY_COUNTERS_MAY_BE_STALE_THIS_MONITOR_DOES_NOT_A_A3EF6837",
@@ -290,6 +294,7 @@ L.sourceIndex={
  ["Use a supported language code outside combat and finish any active operation before changing language."]="LANGUAGE_BUSY",
  ["WA pending urgent/normal/background=%d/%d/%d"]="WA_PENDING_URGENT_NORMAL_BACKGROUND_D_D_D_8BC807F6",
  ["frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d"]="FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57",
+ ["v%s build=%s betöltve=%d heap=%.1fMiB; a képkockakimaradás önmagában nem azonosítja az okot."]="V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813",
  ["v%s build=%s loaded=%d heap=%.1fMiB; frame gaps do not identify their cause."]="V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813",
  ["Útmutató"]="GUIDE",
 }

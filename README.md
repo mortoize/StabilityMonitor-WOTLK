@@ -1,4 +1,4 @@
-> Current development candidate: `0.3.4-RC1`, reviewed with ElvUI `2026.12.17-Mortoize-RC4`. See [compatibility](COMPATIBILITY.md). Native acceptance is pending.
+> Current release candidate: `0.3.5-RC1`. Hungarian localization repaired and checked in Lua 5.1 and LuaJIT. Native rendering and live raid/server acceptance remain separate.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Collect bounded, opt-in diagnostics for frame gaps, addon phases and library state.**
 
-[Download](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/download/v0.3.3-RC1/StabilityMonitor-WOTLK-0.3.2-RC1.zip) · [Documentation](docs/README.md) · [Report an issue](https://github.com/mortoize/StabilityMonitor-WOTLK/issues) · [Support development](https://buymeacoffee.com/mortoize)
+[Download](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/download/v0.3.5-RC1/StabilityMonitor-WOTLK-0.3.5-RC1.zip) · [Documentation](docs/README.md) · [Report an issue](https://github.com/mortoize/StabilityMonitor-WOTLK/issues) · [Support development](https://buymeacoffee.com/mortoize)
 
 [Features](#features) · [Quick start](#quick-start) · [Install](#install-and-update) · [Languages](#documentation-and-languages) · [Help](#help-and-support)
 
@@ -41,7 +41,7 @@
 **Original World of Warcraft 3.3.5a · build 12340 · Interface 30300 · Lua 5.1.**
 
 <!-- installer-download:start -->
-**Download the installable RC ZIP:** [StabilityMonitor-WOTLK-0.3.2-RC1.zip](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/download/v0.3.2-RC1/StabilityMonitor-WOTLK-0.3.2-RC1.zip)
+**Download the installable RC ZIP:** [StabilityMonitor-WOTLK-0.3.2-RC1.zip](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/download/v0.3.5-RC1/StabilityMonitor-WOTLK-0.3.5-RC1.zip)
 
 Current candidate: **0.3.2-RC1** — RC prerelease. [Release notes and SHA256 checksums](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/tag/v0.3.2-RC1). Use the installer ZIP; GitHub's automatic source archive is for development.
 <!-- installer-download:end -->

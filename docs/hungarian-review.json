@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "policy": "wotlk-hungarian-localization/2026-12-26",
+  "reviewed_messages": {
+    "MEASUREMENT_STARTED_MST_STOP_PRINTS_THE_COUNTERS_7C9FEE96": {
+      "enUS": "Measurement started. /mst stop prints the counters.",
+      "huHU": "A mérés elindult. A /mst stop kiírja a számlálókat.",
+      "audit_id": "HU-252",
+      "category": "meaning_or_operation"
+    },
+    "FRAMES_D_AVG_2FMS_MAX_2FMS_33_50_100_250_1000MS_D_D_D4C18B57": {
+      "enUS": "frames=%d avg=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
+      "huHU": "Képkockák=%d átlag=%.2fms max=%.2fms >=33/50/100/250/1000ms=%d/%d/%d/%d/%d",
+      "audit_id": "HU-253",
+      "category": "meaning_or_operation"
+    },
+    "V_S_BUILD_S_LOADED_D_HEAP_1FMIB_FRAME_GAPS_DO_NOT_ID_A5AC1813": {
+      "enUS": "v%s build=%s loaded=%d heap=%.1fMiB; frame gaps do not identify their cause.",
+      "huHU": "v%s build=%s betöltve=%d heap=%.1fMiB; a képkockakimaradás önmagában nem azonosítja az okot.",
+      "audit_id": "HU-254",
+      "category": "meaning_or_operation"
+    },
+    "DBM_SCHEDULER_S_CALLBACKS_D_BUDGET_DEFERRALS_D_MAX_B_E0AF34AF": {
+      "enUS": "DBM scheduler=%s callbacks=%d budget deferrals=%d max batch=%d max lateness=%.3fs",
+      "huHU": "DBM-ütemező=%s callbackek=%d keret miatti halasztások=%d max köteg=%d max késés=%.3fs",
+      "audit_id": "HU-255",
+      "category": "meaning_or_operation"
+    },
+    "MEMORY_COUNTERS_MAY_BE_STALE_THIS_MONITOR_DOES_NOT_A_A3EF6837": {
+      "enUS": "Memory counters may be stale. This monitor does not alter hooks or force collection.",
+      "huHU": "A memóriaszámlálók elavultak lehetnek. A monitor nem módosít hookokat és nem kényszerít szemétgyűjtést.",
+      "audit_id": "HU-256",
+      "category": "meaning_or_operation"
+    }
+  },
+  "excluded_source_literals": {},
+  "native_aliases": []
+}
