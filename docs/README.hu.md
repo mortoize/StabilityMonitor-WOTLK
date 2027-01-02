@@ -1,15 +1,15 @@
 # StabilityMonitor-WOTLK
 
-> A `0.3.0-RC5` verzió dokumentációja (RC előkiadás).
+> A 0.3.5 stabil verzió dokumentációja.
 
 Opt-in, bounded diagnostics for original WotLK addon phases and frame gaps.
 
-Original WoW 3.3.5a / build 12340 / Interface 30300 / Lua 5.1. Verzió: 0.2.0-RC2.
+Original WoW 3.3.5a / build 12340 / Interface 30300 / Lua 5.1. Verzió: 0.3.5.
 
 <!-- installer-download:start -->
-**Telepíthető ZIP letöltése:** [StabilityMonitor-WOTLK-0.2.0-RC2.zip](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/download/v0.3.5-RC1/StabilityMonitor-WOTLK-0.3.5-RC1.zip)
+**Telepíthető stabil ZIP** [StabilityMonitor-WOTLK-0.3.5.zip](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/download/v0.3.5/StabilityMonitor-WOTLK-0.3.5.zip)
 
-[Kiadási leírás és SHA256 ellenőrzőösszeg](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/tag/v0.2.0-RC2). Ez RC/beta prerelease; a ZIP tartós kiadási melléklet, bejelentkezés nélkül letölthető. A GitHub `releases/latest` rövidítése nem listáz prerelease-t. Az automatikus **Source code (zip)** fejlesztői forrás, nem a telepítő.
+[Kiadási leírás és SHA256-ellenőrzőösszeg](https://github.com/mortoize/StabilityMonitor-WOTLK/releases/tag/v0.3.5)
 <!-- installer-download:end -->
 
 
